@@ -1,0 +1,14 @@
+C:\lucia\3eranio\taller_1\tl1-tp10-2026-luciaip\tareas\obj\Debug\net10.0\tl1-tp10-2026-luciaip.GeneratedMSBuildEditorConfig.editorconfig
+C:\lucia\3eranio\taller_1\tl1-tp10-2026-luciaip\tareas\obj\Debug\net10.0\tl1-tp10-2026-luciaip.AssemblyInfoInputs.cache
+C:\lucia\3eranio\taller_1\tl1-tp10-2026-luciaip\tareas\obj\Debug\net10.0\tl1-tp10-2026-luciaip.AssemblyInfo.cs
+C:\lucia\3eranio\taller_1\tl1-tp10-2026-luciaip\tareas\obj\Debug\net10.0\tl1-tp10-2026-luciaip.csproj.CoreCompileInputs.cache
+C:\lucia\3eranio\taller_1\tl1-tp10-2026-luciaip\tareas\bin\Debug\net10.0\tl1-tp10-2026-luciaip.exe
+C:\lucia\3eranio\taller_1\tl1-tp10-2026-luciaip\tareas\bin\Debug\net10.0\tl1-tp10-2026-luciaip.deps.json
+C:\lucia\3eranio\taller_1\tl1-tp10-2026-luciaip\tareas\bin\Debug\net10.0\tl1-tp10-2026-luciaip.runtimeconfig.json
+C:\lucia\3eranio\taller_1\tl1-tp10-2026-luciaip\tareas\bin\Debug\net10.0\tl1-tp10-2026-luciaip.dll
+C:\lucia\3eranio\taller_1\tl1-tp10-2026-luciaip\tareas\bin\Debug\net10.0\tl1-tp10-2026-luciaip.pdb
+C:\lucia\3eranio\taller_1\tl1-tp10-2026-luciaip\tareas\obj\Debug\net10.0\tl1-tp10-2026-luciaip.dll
+C:\lucia\3eranio\taller_1\tl1-tp10-2026-luciaip\tareas\obj\Debug\net10.0\refint\tl1-tp10-2026-luciaip.dll
+C:\lucia\3eranio\taller_1\tl1-tp10-2026-luciaip\tareas\obj\Debug\net10.0\tl1-tp10-2026-luciaip.pdb
+C:\lucia\3eranio\taller_1\tl1-tp10-2026-luciaip\tareas\obj\Debug\net10.0\tl1-tp10-2026-luciaip.genruntimeconfig.cache
+C:\lucia\3eranio\taller_1\tl1-tp10-2026-luciaip\tareas\obj\Debug\net10.0\ref\tl1-tp10-2026-luciaip.dll

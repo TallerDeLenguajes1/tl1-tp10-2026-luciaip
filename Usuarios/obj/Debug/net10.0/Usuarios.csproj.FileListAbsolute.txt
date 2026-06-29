@@ -1,0 +1,14 @@
+C:\lucia\3eranio\taller_1\tl1-tp10-2026-luciaip\Usuarios\obj\Debug\net10.0\Usuarios.GeneratedMSBuildEditorConfig.editorconfig
+C:\lucia\3eranio\taller_1\tl1-tp10-2026-luciaip\Usuarios\obj\Debug\net10.0\Usuarios.AssemblyInfoInputs.cache
+C:\lucia\3eranio\taller_1\tl1-tp10-2026-luciaip\Usuarios\obj\Debug\net10.0\Usuarios.AssemblyInfo.cs
+C:\lucia\3eranio\taller_1\tl1-tp10-2026-luciaip\Usuarios\obj\Debug\net10.0\Usuarios.csproj.CoreCompileInputs.cache
+C:\lucia\3eranio\taller_1\tl1-tp10-2026-luciaip\Usuarios\bin\Debug\net10.0\Usuarios.exe
+C:\lucia\3eranio\taller_1\tl1-tp10-2026-luciaip\Usuarios\bin\Debug\net10.0\Usuarios.deps.json
+C:\lucia\3eranio\taller_1\tl1-tp10-2026-luciaip\Usuarios\bin\Debug\net10.0\Usuarios.runtimeconfig.json
+C:\lucia\3eranio\taller_1\tl1-tp10-2026-luciaip\Usuarios\bin\Debug\net10.0\Usuarios.dll
+C:\lucia\3eranio\taller_1\tl1-tp10-2026-luciaip\Usuarios\bin\Debug\net10.0\Usuarios.pdb
+C:\lucia\3eranio\taller_1\tl1-tp10-2026-luciaip\Usuarios\obj\Debug\net10.0\Usuarios.dll
+C:\lucia\3eranio\taller_1\tl1-tp10-2026-luciaip\Usuarios\obj\Debug\net10.0\refint\Usuarios.dll
+C:\lucia\3eranio\taller_1\tl1-tp10-2026-luciaip\Usuarios\obj\Debug\net10.0\Usuarios.pdb
+C:\lucia\3eranio\taller_1\tl1-tp10-2026-luciaip\Usuarios\obj\Debug\net10.0\Usuarios.genruntimeconfig.cache
+C:\lucia\3eranio\taller_1\tl1-tp10-2026-luciaip\Usuarios\obj\Debug\net10.0\ref\Usuarios.dll

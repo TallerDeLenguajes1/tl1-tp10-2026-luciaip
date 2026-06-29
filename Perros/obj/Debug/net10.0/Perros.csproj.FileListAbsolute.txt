@@ -1,0 +1,14 @@
+C:\lucia\3eranio\taller_1\tl1-tp10-2026-luciaip\Perros\obj\Debug\net10.0\Perros.GeneratedMSBuildEditorConfig.editorconfig
+C:\lucia\3eranio\taller_1\tl1-tp10-2026-luciaip\Perros\obj\Debug\net10.0\Perros.AssemblyInfoInputs.cache
+C:\lucia\3eranio\taller_1\tl1-tp10-2026-luciaip\Perros\obj\Debug\net10.0\Perros.AssemblyInfo.cs
+C:\lucia\3eranio\taller_1\tl1-tp10-2026-luciaip\Perros\obj\Debug\net10.0\Perros.csproj.CoreCompileInputs.cache
+C:\lucia\3eranio\taller_1\tl1-tp10-2026-luciaip\Perros\bin\Debug\net10.0\Perros.exe
+C:\lucia\3eranio\taller_1\tl1-tp10-2026-luciaip\Perros\bin\Debug\net10.0\Perros.deps.json
+C:\lucia\3eranio\taller_1\tl1-tp10-2026-luciaip\Perros\bin\Debug\net10.0\Perros.runtimeconfig.json
+C:\lucia\3eranio\taller_1\tl1-tp10-2026-luciaip\Perros\bin\Debug\net10.0\Perros.dll
+C:\lucia\3eranio\taller_1\tl1-tp10-2026-luciaip\Perros\bin\Debug\net10.0\Perros.pdb
+C:\lucia\3eranio\taller_1\tl1-tp10-2026-luciaip\Perros\obj\Debug\net10.0\Perros.dll
+C:\lucia\3eranio\taller_1\tl1-tp10-2026-luciaip\Perros\obj\Debug\net10.0\refint\Perros.dll
+C:\lucia\3eranio\taller_1\tl1-tp10-2026-luciaip\Perros\obj\Debug\net10.0\Perros.pdb
+C:\lucia\3eranio\taller_1\tl1-tp10-2026-luciaip\Perros\obj\Debug\net10.0\Perros.genruntimeconfig.cache
+C:\lucia\3eranio\taller_1\tl1-tp10-2026-luciaip\Perros\obj\Debug\net10.0\ref\Perros.dll
